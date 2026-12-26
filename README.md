@@ -6,11 +6,10 @@
 - **Languages:** Python, SQL (PostgreSQL)
 - **Data Engineering:** Apache Spark (PySpark), Apache Airflow, Apache Kafka, dbt, ETL/ELT, data modeling, data quality
 - **AWS:** Amazon S3, AWS Glue Crawlers, Amazon EMR, Amazon QuickSight
-- **Other cloud:** Microsoft Azure, Google Cloud Platform (GCP)
 - **BI / ML:** Power BI, PyTorch, scikit-learn, pandas, NumPy, SciPy
 
 ## Featured work
-- **AI Text-Ready Data Pipeline (AWS)** — End-to-end pipeline converting raw newspaper text into AI/LLM-ready datasets with S3, Glue Crawlers, Spark on EMR, MiniLM-L6-v2 embeddings, and QuickSight visualization. *(Azure version in progress.)*
+- **AI Text-Ready Data Pipeline (AWS)** — End-to-end pipeline converting raw newspaper text into AI/LLM-ready datasets with S3, Glue Crawlers, Spark on EMR, MiniLM-L6-v2 embeddings, and QuickSight visualization.
 - **Pedestrian Trajectory Prediction (M.S. Capstone)** — Python/PyTorch pipeline across 66K records from 1,950 people in 6 datasets; benchmarked 6 methods, trained 1,100+ models, and validated results with 368 bootstrap confidence intervals and 60 paired t-tests.
 
 ## Connect
