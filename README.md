@@ -9,8 +9,8 @@
 - **BI / ML:** Power BI, PyTorch, scikit-learn, pandas, NumPy, SciPy
 
 ## Featured work
-- **AI Text-Ready Data Pipeline (AWS)** — End-to-end pipeline converting a 2.7M-article news corpus into LLM-ready datasets: S3 three-zone lake, Glue Crawlers, Spark on EMR Serverless, SageMaker MiniLM-L6-v2 embeddings (44,816), Athena SQL, all in Terraform. 95.7% cleaning retention; Athena scan 153 MB → under 1 MB; total AWS cost under $3. Repo: https://github.com/Ravikanth483/aws-news-text-pipeline
-- **Pedestrian Trajectory Prediction (M.S. Capstone)** — Python/PyTorch pipeline across 66K records from 1,950 people in 6 datasets; benchmarked 6 methods, trained 1,100+ models, and validated results with 368 bootstrap confidence intervals and 60 paired t-tests.
+- **[AI Text-Ready Data Pipeline (AWS)](https://github.com/Ravikanth483/aws-news-text-pipeline)** — End-to-end pipeline converting a 2.7M-article news corpus into LLM-ready datasets: S3 three-zone lake, Glue Crawlers, Spark on EMR Serverless, SageMaker MiniLM-L6-v2 embeddings (44,816), Athena SQL, all in Terraform. 95.7% cleaning retention; Athena scan 153 MB → under 1 MB; total AWS cost under $3. Repo: https://github.com/Ravikanth483/aws-news-text-pipeline
+- **[Pedestrian Trajectory Prediction (M.S. Capstone)](https://github.com/Ravikanth483/Pedestrian-Trajectory-Prediction)** — Python/PyTorch pipeline across 66K records from 1,950 people in 6 datasets; benchmarked 6 methods, trained 1,100+ models, and validated results with 368 bootstrap confidence intervals and 60 paired t-tests. Repo: https://github.com/Ravikanth483/Pedestrian-Trajectory-Prediction
 
 ## Connect
 - LinkedIn: https://www.linkedin.com/in/ravikanth2001
